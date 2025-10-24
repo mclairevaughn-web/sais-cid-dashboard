@@ -1,0 +1,217 @@
+Year,School_ID,School_Name,Region,School_Size,School_Type,Active_Data_Submission,Eligible_Leaders,Leaders_Trained,Data_Completeness,Pay_Satisfaction,Retention_Rate,Total_Active_Users,Total_Logins,Role,Median_Pay_Women,Median_Pay_Men,Benchmark_Median,Gender_Pay_Ratio,Comp_Competitiveness_Index,Training_Rate,Adoption,Frequency_per_User
+2023,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.633,0.732,0.918,10,30,Teacher,54614.0,54214.0,58000,1.007,0.938,0.625,1,3.0
+2023,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.633,0.732,0.918,10,30,Division Director,78057.0,82520.0,78000,0.946,1.029,0.625,1,3.0
+2023,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.633,0.732,0.918,10,30,Administrator,88875.0,93938.0,90000,0.946,1.016,0.625,1,3.0
+2023,SAIS_101,School B,Mid-Atlantic,Small,Day,0,8,3,0.679,0.527,0.5,10,28,Teacher,53950.0,55651.0,58000,0.969,0.945,0.375,0,2.8
+2023,SAIS_101,School B,Mid-Atlantic,Small,Day,0,8,3,0.679,0.527,0.5,10,28,Division Director,70662.0,77005.0,78000,0.918,0.947,0.375,0,2.8
+2023,SAIS_101,School B,Mid-Atlantic,Small,Day,0,8,3,0.679,0.527,0.5,10,28,Administrator,99609.0,104496.0,90000,0.953,1.134,0.375,0,2.8
+2023,SAIS_102,School C,Southeast,Large,Hybrid,0,18,10,0.479,0.636,0.724,30,89,Teacher,55533.0,58953.0,58000,0.942,0.987,0.556,0,2.97
+2023,SAIS_102,School C,Southeast,Large,Hybrid,0,18,10,0.479,0.636,0.724,30,89,Division Director,71477.0,75882.0,78000,0.942,0.945,0.556,0,2.97
+2023,SAIS_102,School C,Southeast,Large,Hybrid,0,18,10,0.479,0.636,0.724,30,89,Administrator,98757.0,102916.0,90000,0.96,1.12,0.556,0,2.97
+2023,SAIS_103,School D,Southeast,Large,Boarding,1,18,8,0.749,0.582,0.677,30,84,Teacher,48482.0,50193.0,58000,0.966,0.851,0.444,1,2.8
+2023,SAIS_103,School D,Southeast,Large,Boarding,1,18,8,0.749,0.582,0.677,30,84,Division Director,78687.0,81529.0,78000,0.965,1.027,0.444,1,2.8
+2023,SAIS_103,School D,Southeast,Large,Boarding,1,18,8,0.749,0.582,0.677,30,84,Administrator,84489.0,88846.0,90000,0.951,0.963,0.444,1,2.8
+2023,SAIS_104,School E,Southeast,Small,Day,1,8,1,0.564,0.643,0.797,10,34,Teacher,46592.0,48047.0,58000,0.97,0.816,0.125,1,3.4
+2023,SAIS_104,School E,Southeast,Small,Day,1,8,1,0.564,0.643,0.797,10,34,Division Director,70824.0,75370.0,78000,0.94,0.937,0.125,1,3.4
+2023,SAIS_104,School E,Southeast,Small,Day,1,8,1,0.564,0.643,0.797,10,34,Administrator,91485.0,92323.0,90000,0.991,1.021,0.125,1,3.4
+2023,SAIS_105,School F,Southeast,Large,Day,0,18,12,0.549,0.655,0.758,30,101,Teacher,52034.0,54519.0,58000,0.954,0.919,0.667,0,3.37
+2023,SAIS_105,School F,Southeast,Large,Day,0,18,12,0.549,0.655,0.758,30,101,Division Director,65891.0,71302.0,78000,0.924,0.879,0.667,0,3.37
+2023,SAIS_105,School F,Southeast,Large,Day,0,18,12,0.549,0.655,0.758,30,101,Administrator,93382.0,93318.0,90000,1.001,1.037,0.667,0,3.37
+2023,SAIS_106,School G,Midwest,Small,Boarding,0,8,4,0.77,0.709,0.744,10,34,Teacher,62792.0,65481.0,58000,0.959,1.106,0.5,0,3.4
+2023,SAIS_106,School G,Midwest,Small,Boarding,0,8,4,0.77,0.709,0.744,10,34,Division Director,81294.0,92232.0,78000,0.881,1.112,0.5,0,3.4
+2023,SAIS_106,School G,Midwest,Small,Boarding,0,8,4,0.77,0.709,0.744,10,34,Administrator,93109.0,96726.0,90000,0.963,1.055,0.5,0,3.4
+2023,SAIS_107,School H,Southwest,Small,Day,0,8,4,0.661,0.521,0.586,10,34,Teacher,63005.0,66710.0,58000,0.944,1.118,0.5,0,3.4
+2023,SAIS_107,School H,Southwest,Small,Day,0,8,4,0.661,0.521,0.586,10,34,Division Director,70890.0,75020.0,78000,0.945,0.935,0.5,0,3.4
+2023,SAIS_107,School H,Southwest,Small,Day,0,8,4,0.661,0.521,0.586,10,34,Administrator,95113.0,98069.0,90000,0.97,1.073,0.5,0,3.4
+2023,SAIS_108,School I,Midwest,Medium,Boarding,1,12,6,0.712,0.688,0.836,18,53,Teacher,54006.0,56954.0,58000,0.948,0.957,0.5,1,2.94
+2023,SAIS_108,School I,Midwest,Medium,Boarding,1,12,6,0.712,0.688,0.836,18,53,Division Director,66795.0,68940.0,78000,0.969,0.87,0.5,1,2.94
+2023,SAIS_108,School I,Midwest,Medium,Boarding,1,12,6,0.712,0.688,0.836,18,53,Administrator,89032.0,92727.0,90000,0.96,1.01,0.5,1,2.94
+2023,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,6,0.48,0.646,0.702,18,52,Teacher,57921.0,59582.0,58000,0.972,1.013,0.5,1,2.89
+2023,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,6,0.48,0.646,0.702,18,52,Division Director,89655.0,92884.0,78000,0.965,1.17,0.5,1,2.89
+2023,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,6,0.48,0.646,0.702,18,52,Administrator,91341.0,95368.0,90000,0.958,1.037,0.5,1,2.89
+2023,SAIS_110,School K,Midwest,Small,Boarding,1,8,0,0.647,0.685,0.937,10,30,Teacher,57176.0,59623.0,58000,0.959,1.007,0.0,1,3.0
+2023,SAIS_110,School K,Midwest,Small,Boarding,1,8,0,0.647,0.685,0.937,10,30,Division Director,69508.0,69907.0,78000,0.994,0.894,0.0,1,3.0
+2023,SAIS_110,School K,Midwest,Small,Boarding,1,8,0,0.647,0.685,0.937,10,30,Administrator,93640.0,95188.0,90000,0.984,1.049,0.0,1,3.0
+2023,SAIS_111,School L,Southwest,Small,Hybrid,1,8,2,0.818,0.568,0.689,10,45,Teacher,51838.0,54970.0,58000,0.943,0.921,0.25,1,4.5
+2023,SAIS_111,School L,Southwest,Small,Hybrid,1,8,2,0.818,0.568,0.689,10,45,Division Director,76394.0,80849.0,78000,0.945,1.008,0.25,1,4.5
+2023,SAIS_111,School L,Southwest,Small,Hybrid,1,8,2,0.818,0.568,0.689,10,45,Administrator,77311.0,80360.0,90000,0.962,0.876,0.25,1,4.5
+2023,SAIS_112,School M,Southeast,Medium,Day,0,12,5,0.707,0.606,0.795,18,52,Teacher,53581.0,54430.0,58000,0.984,0.931,0.417,0,2.89
+2023,SAIS_112,School M,Southeast,Medium,Day,0,12,5,0.707,0.606,0.795,18,52,Division Director,66675.0,68963.0,78000,0.967,0.869,0.417,0,2.89
+2023,SAIS_112,School M,Southeast,Medium,Day,0,12,5,0.707,0.606,0.795,18,52,Administrator,92439.0,101384.0,90000,0.912,1.077,0.417,0,2.89
+2023,SAIS_113,School N,Southwest,Large,Hybrid,1,18,11,0.681,0.743,0.736,30,88,Teacher,59468.0,61376.0,58000,0.969,1.042,0.611,1,2.93
+2023,SAIS_113,School N,Southwest,Large,Hybrid,1,18,11,0.681,0.743,0.736,30,88,Division Director,78368.0,80759.0,78000,0.97,1.02,0.611,1,2.93
+2023,SAIS_113,School N,Southwest,Large,Hybrid,1,18,11,0.681,0.743,0.736,30,88,Administrator,83675.0,86533.0,90000,0.967,0.946,0.611,1,2.93
+2023,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,11,0.564,0.829,0.942,30,88,Teacher,60303.0,64789.0,58000,0.931,1.078,0.611,1,2.93
+2023,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,11,0.564,0.829,0.942,30,88,Division Director,84190.0,84633.0,78000,0.995,1.082,0.611,1,2.93
+2023,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,11,0.564,0.829,0.942,30,88,Administrator,85113.0,86069.0,90000,0.989,0.951,0.611,1,2.93
+2023,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,8,0.749,0.832,0.895,18,53,Teacher,53528.0,57217.0,58000,0.936,0.955,0.667,1,2.94
+2023,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,8,0.749,0.832,0.895,18,53,Division Director,77825.0,80213.0,78000,0.97,1.013,0.667,1,2.94
+2023,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,8,0.749,0.832,0.895,18,53,Administrator,92777.0,94207.0,90000,0.985,1.039,0.667,1,2.94
+2023,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,7,0.824,0.659,0.929,18,61,Teacher,49595.0,53450.0,58000,0.928,0.888,0.583,1,3.39
+2023,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,7,0.824,0.659,0.929,18,61,Division Director,76633.0,80388.0,78000,0.953,1.007,0.583,1,3.39
+2023,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,7,0.824,0.659,0.929,18,61,Administrator,91430.0,93852.0,90000,0.974,1.029,0.583,1,3.39
+2023,SAIS_117,School R,Southwest,Small,Boarding,1,8,4,0.548,0.559,0.608,10,37,Teacher,56619.0,61367.0,58000,0.923,1.017,0.5,1,3.7
+2023,SAIS_117,School R,Southwest,Small,Boarding,1,8,4,0.548,0.559,0.608,10,37,Division Director,77940.0,80221.0,78000,0.972,1.014,0.5,1,3.7
+2023,SAIS_117,School R,Southwest,Small,Boarding,1,8,4,0.548,0.559,0.608,10,37,Administrator,82130.0,85143.0,90000,0.965,0.929,0.5,1,3.7
+2023,SAIS_118,School S,Mid-Atlantic,Large,Boarding,0,18,10,0.513,0.709,0.828,30,102,Teacher,61660.0,67119.0,58000,0.919,1.11,0.556,0,3.4
+2023,SAIS_118,School S,Mid-Atlantic,Large,Boarding,0,18,10,0.513,0.709,0.828,30,102,Division Director,72733.0,74563.0,78000,0.975,0.944,0.556,0,3.4
+2023,SAIS_118,School S,Mid-Atlantic,Large,Boarding,0,18,10,0.513,0.709,0.828,30,102,Administrator,94016.0,96382.0,90000,0.975,1.058,0.556,0,3.4
+2023,SAIS_119,School T,Southeast,Large,Hybrid,1,18,18,0.719,0.771,0.918,30,99,Teacher,53568.0,54507.0,58000,0.983,0.932,1.0,1,3.3
+2023,SAIS_119,School T,Southeast,Large,Hybrid,1,18,18,0.719,0.771,0.918,30,99,Division Director,68973.0,72382.0,78000,0.953,0.906,1.0,1,3.3
+2023,SAIS_119,School T,Southeast,Large,Hybrid,1,18,18,0.719,0.771,0.918,30,99,Administrator,82398.0,85612.0,90000,0.962,0.933,1.0,1,3.3
+2023,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,8,0.426,0.735,0.702,10,29,Teacher,63300.0,65805.0,58000,0.962,1.113,1.0,1,2.9
+2023,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,8,0.426,0.735,0.702,10,29,Division Director,70468.0,75082.0,78000,0.939,0.933,1.0,1,2.9
+2023,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,8,0.426,0.735,0.702,10,29,Administrator,93314.0,99472.0,90000,0.938,1.071,1.0,1,2.9
+2023,SAIS_121,School V,Southwest,Large,Hybrid,0,18,11,0.655,0.628,0.858,30,99,Teacher,47753.0,49454.0,58000,0.966,0.838,0.611,0,3.3
+2023,SAIS_121,School V,Southwest,Large,Hybrid,0,18,11,0.655,0.628,0.858,30,99,Division Director,73334.0,74407.0,78000,0.986,0.947,0.611,0,3.3
+2023,SAIS_121,School V,Southwest,Large,Hybrid,0,18,11,0.655,0.628,0.858,30,99,Administrator,82422.0,86165.0,90000,0.957,0.937,0.611,0,3.3
+2023,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.754,0.584,0.641,30,93,Teacher,56832.0,56105.0,58000,1.013,0.974,0.611,1,3.1
+2023,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.754,0.584,0.641,30,93,Division Director,78706.0,85348.0,78000,0.922,1.052,0.611,1,3.1
+2023,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.754,0.584,0.641,30,93,Administrator,99256.0,96961.0,90000,1.024,1.09,0.611,1,3.1
+2023,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,6,0.468,0.641,0.81,10,27,Teacher,61039.0,62080.0,58000,0.983,1.061,0.75,1,2.7
+2023,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,6,0.468,0.641,0.81,10,27,Division Director,72143.0,75289.0,78000,0.958,0.945,0.75,1,2.7
+2023,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,6,0.468,0.641,0.81,10,27,Administrator,65664.0,70662.0,90000,0.929,0.757,0.75,1,2.7
+2024,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.62,0.871,0.85,10,29,Teacher,56476.0,55738.0,58000,1.013,0.967,0.625,1,2.9
+2024,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.62,0.871,0.85,10,29,Division Director,66703.0,66378.0,78000,1.005,0.853,0.625,1,2.9
+2024,SAIS_100,School A,Southeast,Small,Hybrid,1,8,5,0.62,0.871,0.85,10,29,Administrator,84891.0,90256.0,90000,0.941,0.973,0.625,1,2.9
+2024,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,6,0.794,0.692,0.777,10,29,Teacher,59721.0,60332.0,58000,0.99,1.035,0.75,1,2.9
+2024,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,6,0.794,0.692,0.777,10,29,Division Director,86292.0,92502.0,78000,0.933,1.146,0.75,1,2.9
+2024,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,6,0.794,0.692,0.777,10,29,Administrator,101907.0,111809.0,90000,0.911,1.187,0.75,1,2.9
+2024,SAIS_102,School C,Southeast,Large,Hybrid,1,18,12,0.841,0.762,0.799,30,94,Teacher,51913.0,54512.0,58000,0.952,0.917,0.667,1,3.13
+2024,SAIS_102,School C,Southeast,Large,Hybrid,1,18,12,0.841,0.762,0.799,30,94,Division Director,80015.0,81588.0,78000,0.981,1.036,0.667,1,3.13
+2024,SAIS_102,School C,Southeast,Large,Hybrid,1,18,12,0.841,0.762,0.799,30,94,Administrator,82387.0,82636.0,90000,0.997,0.917,0.667,1,3.13
+2024,SAIS_103,School D,Southeast,Large,Boarding,1,18,13,0.868,0.79,0.812,30,92,Teacher,58621.0,59314.0,58000,0.988,1.017,0.722,1,3.07
+2024,SAIS_103,School D,Southeast,Large,Boarding,1,18,13,0.868,0.79,0.812,30,92,Division Director,74358.0,76381.0,78000,0.974,0.966,0.722,1,3.07
+2024,SAIS_103,School D,Southeast,Large,Boarding,1,18,13,0.868,0.79,0.812,30,92,Administrator,94334.0,99064.0,90000,0.952,1.074,0.722,1,3.07
+2024,SAIS_104,School E,Southeast,Small,Day,1,8,6,0.746,0.723,0.879,10,36,Teacher,59545.0,59004.0,58000,1.009,1.022,0.75,1,3.6
+2024,SAIS_104,School E,Southeast,Small,Day,1,8,6,0.746,0.723,0.879,10,36,Division Director,75269.0,75994.0,78000,0.99,0.97,0.75,1,3.6
+2024,SAIS_104,School E,Southeast,Small,Day,1,8,6,0.746,0.723,0.879,10,36,Administrator,84393.0,86139.0,90000,0.98,0.947,0.75,1,3.6
+2024,SAIS_105,School F,Southeast,Large,Day,1,18,12,0.782,0.788,0.81,30,108,Teacher,49086.0,52578.0,58000,0.934,0.876,0.667,1,3.6
+2024,SAIS_105,School F,Southeast,Large,Day,1,18,12,0.782,0.788,0.81,30,108,Division Director,82467.0,82986.0,78000,0.994,1.061,0.667,1,3.6
+2024,SAIS_105,School F,Southeast,Large,Day,1,18,12,0.782,0.788,0.81,30,108,Administrator,91478.0,92509.0,90000,0.989,1.022,0.667,1,3.6
+2024,SAIS_106,School G,Midwest,Small,Boarding,1,8,5,0.662,0.746,0.779,10,37,Teacher,54732.0,57903.0,58000,0.945,0.971,0.625,1,3.7
+2024,SAIS_106,School G,Midwest,Small,Boarding,1,8,5,0.662,0.746,0.779,10,37,Division Director,74328.0,75661.0,78000,0.982,0.961,0.625,1,3.7
+2024,SAIS_106,School G,Midwest,Small,Boarding,1,8,5,0.662,0.746,0.779,10,37,Administrator,82554.0,87328.0,90000,0.945,0.944,0.625,1,3.7
+2024,SAIS_107,School H,Southwest,Small,Day,1,8,6,0.799,0.699,0.746,10,33,Teacher,49360.0,53202.0,58000,0.928,0.884,0.75,1,3.3
+2024,SAIS_107,School H,Southwest,Small,Day,1,8,6,0.799,0.699,0.746,10,33,Division Director,72154.0,74880.0,78000,0.964,0.943,0.75,1,3.3
+2024,SAIS_107,School H,Southwest,Small,Day,1,8,6,0.799,0.699,0.746,10,33,Administrator,92892.0,91585.0,90000,1.014,1.025,0.75,1,3.3
+2024,SAIS_108,School I,Midwest,Medium,Boarding,1,12,10,0.751,0.738,0.748,18,57,Teacher,55089.0,56232.0,58000,0.98,0.96,0.833,1,3.17
+2024,SAIS_108,School I,Midwest,Medium,Boarding,1,12,10,0.751,0.738,0.748,18,57,Division Director,71316.0,72360.0,78000,0.986,0.921,0.833,1,3.17
+2024,SAIS_108,School I,Midwest,Medium,Boarding,1,12,10,0.751,0.738,0.748,18,57,Administrator,98344.0,101728.0,90000,0.967,1.112,0.833,1,3.17
+2024,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.853,0.708,0.804,18,57,Teacher,58315.0,61591.0,58000,0.947,1.034,0.75,1,3.17
+2024,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.853,0.708,0.804,18,57,Division Director,79049.0,80257.0,78000,0.985,1.021,0.75,1,3.17
+2024,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.853,0.708,0.804,18,57,Administrator,101886.0,102011.0,90000,0.999,1.133,0.75,1,3.17
+2024,SAIS_110,School K,Midwest,Small,Boarding,1,8,8,0.678,0.81,0.903,10,45,Teacher,51738.0,54761.0,58000,0.945,0.918,1.0,1,4.5
+2024,SAIS_110,School K,Midwest,Small,Boarding,1,8,8,0.678,0.81,0.903,10,45,Division Director,69658.0,76861.0,78000,0.906,0.939,1.0,1,4.5
+2024,SAIS_110,School K,Midwest,Small,Boarding,1,8,8,0.678,0.81,0.903,10,45,Administrator,82905.0,87524.0,90000,0.947,0.947,1.0,1,4.5
+2024,SAIS_111,School L,Southwest,Small,Hybrid,1,8,5,0.811,0.89,0.98,10,28,Teacher,53418.0,54245.0,58000,0.985,0.928,0.625,1,2.8
+2024,SAIS_111,School L,Southwest,Small,Hybrid,1,8,5,0.811,0.89,0.98,10,28,Division Director,70621.0,68902.0,78000,1.025,0.894,0.625,1,2.8
+2024,SAIS_111,School L,Southwest,Small,Hybrid,1,8,5,0.811,0.89,0.98,10,28,Administrator,96273.0,100711.0,90000,0.956,1.094,0.625,1,2.8
+2024,SAIS_112,School M,Southeast,Medium,Day,1,12,4,0.932,0.731,0.897,18,48,Teacher,51920.0,53517.0,58000,0.97,0.909,0.333,1,2.67
+2024,SAIS_112,School M,Southeast,Medium,Day,1,12,4,0.932,0.731,0.897,18,48,Division Director,74108.0,77478.0,78000,0.957,0.972,0.333,1,2.67
+2024,SAIS_112,School M,Southeast,Medium,Day,1,12,4,0.932,0.731,0.897,18,48,Administrator,89040.0,94929.0,90000,0.938,1.022,0.333,1,2.67
+2024,SAIS_113,School N,Southwest,Large,Hybrid,1,18,12,0.784,0.781,0.911,30,89,Teacher,51093.0,50671.0,58000,1.008,0.877,0.667,1,2.97
+2024,SAIS_113,School N,Southwest,Large,Hybrid,1,18,12,0.784,0.781,0.911,30,89,Division Director,77917.0,82230.0,78000,0.948,1.027,0.667,1,2.97
+2024,SAIS_113,School N,Southwest,Large,Hybrid,1,18,12,0.784,0.781,0.911,30,89,Administrator,99808.0,102528.0,90000,0.973,1.124,0.667,1,2.97
+2024,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,14,0.778,0.905,0.98,30,94,Teacher,63666.0,64350.0,58000,0.989,1.104,0.778,1,3.13
+2024,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,14,0.778,0.905,0.98,30,94,Division Director,85367.0,90714.0,78000,0.941,1.129,0.778,1,3.13
+2024,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,14,0.778,0.905,0.98,30,94,Administrator,96524.0,96355.0,90000,1.002,1.072,0.778,1,3.13
+2024,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,4,0.628,0.577,0.638,18,61,Teacher,65535.0,67407.0,58000,0.972,1.146,0.333,1,3.39
+2024,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,4,0.628,0.577,0.638,18,61,Division Director,86343.0,92982.0,78000,0.929,1.15,0.333,1,3.39
+2024,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,4,0.628,0.577,0.638,18,61,Administrator,77961.0,80510.0,90000,0.968,0.88,0.333,1,3.39
+2024,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,9,0.766,0.575,0.648,18,49,Teacher,58045.0,59169.0,58000,0.981,1.01,0.75,1,2.72
+2024,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,9,0.766,0.575,0.648,18,49,Division Director,68017.0,71253.0,78000,0.955,0.893,0.75,1,2.72
+2024,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,9,0.766,0.575,0.648,18,49,Administrator,78580.0,81167.0,90000,0.968,0.887,0.75,1,2.72
+2024,SAIS_117,School R,Southwest,Small,Boarding,1,8,7,0.652,0.78,0.823,10,27,Teacher,55693.0,59314.0,58000,0.939,0.991,0.875,1,2.7
+2024,SAIS_117,School R,Southwest,Small,Boarding,1,8,7,0.652,0.78,0.823,10,27,Division Director,72004.0,77087.0,78000,0.934,0.956,0.875,1,2.7
+2024,SAIS_117,School R,Southwest,Small,Boarding,1,8,7,0.652,0.78,0.823,10,27,Administrator,102617.0,105675.0,90000,0.971,1.157,0.875,1,2.7
+2024,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,11,0.796,0.731,0.796,30,99,Teacher,61534.0,64495.0,58000,0.954,1.086,0.611,1,3.3
+2024,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,11,0.796,0.731,0.796,30,99,Division Director,74427.0,77387.0,78000,0.962,0.973,0.611,1,3.3
+2024,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,11,0.796,0.731,0.796,30,99,Administrator,71989.0,77864.0,90000,0.925,0.833,0.611,1,3.3
+2024,SAIS_119,School T,Southeast,Large,Hybrid,1,18,15,0.967,0.72,0.84,30,97,Teacher,69911.0,69661.0,58000,1.004,1.203,0.833,1,3.23
+2024,SAIS_119,School T,Southeast,Large,Hybrid,1,18,15,0.967,0.72,0.84,30,97,Division Director,72444.0,76959.0,78000,0.941,0.958,0.833,1,3.23
+2024,SAIS_119,School T,Southeast,Large,Hybrid,1,18,15,0.967,0.72,0.84,30,97,Administrator,75015.0,76852.0,90000,0.976,0.844,0.833,1,3.23
+2024,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,4,0.599,0.688,0.693,10,42,Teacher,62615.0,64567.0,58000,0.97,1.096,0.5,1,4.2
+2024,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,4,0.599,0.688,0.693,10,42,Division Director,87490.0,89980.0,78000,0.972,1.138,0.5,1,4.2
+2024,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,4,0.599,0.688,0.693,10,42,Administrator,85963.0,84635.0,90000,1.016,0.948,0.5,1,4.2
+2024,SAIS_121,School V,Southwest,Large,Hybrid,1,18,13,0.646,0.725,0.743,30,87,Teacher,63136.0,61459.0,58000,1.027,1.074,0.722,1,2.9
+2024,SAIS_121,School V,Southwest,Large,Hybrid,1,18,13,0.646,0.725,0.743,30,87,Division Director,68816.0,69730.0,78000,0.987,0.888,0.722,1,2.9
+2024,SAIS_121,School V,Southwest,Large,Hybrid,1,18,13,0.646,0.725,0.743,30,87,Administrator,83369.0,87262.0,90000,0.955,0.948,0.722,1,2.9
+2024,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.666,0.744,0.766,30,97,Teacher,58145.0,60389.0,58000,0.963,1.022,0.611,1,3.23
+2024,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.666,0.744,0.766,30,97,Division Director,72048.0,75625.0,78000,0.953,0.947,0.611,1,3.23
+2024,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,11,0.666,0.744,0.766,30,97,Administrator,96208.0,97670.0,90000,0.985,1.077,0.611,1,3.23
+2024,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.782,0.8,0.763,10,35,Teacher,56060.0,56791.0,58000,0.987,0.973,0.375,1,3.5
+2024,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.782,0.8,0.763,10,35,Division Director,71455.0,78020.0,78000,0.916,0.958,0.375,1,3.5
+2024,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.782,0.8,0.763,10,35,Administrator,78626.0,80937.0,90000,0.971,0.886,0.375,1,3.5
+2025,SAIS_100,School A,Southeast,Small,Hybrid,1,8,6,0.781,0.851,0.815,10,31,Teacher,48874.0,50887.0,58000,0.96,0.86,0.75,1,3.1
+2025,SAIS_100,School A,Southeast,Small,Hybrid,1,8,6,0.781,0.851,0.815,10,31,Division Director,74019.0,77573.0,78000,0.954,0.972,0.75,1,3.1
+2025,SAIS_100,School A,Southeast,Small,Hybrid,1,8,6,0.781,0.851,0.815,10,31,Administrator,85161.0,84302.0,90000,1.01,0.941,0.75,1,3.1
+2025,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,5,0.99,0.71,0.827,10,40,Teacher,46953.0,49110.0,58000,0.956,0.828,0.625,1,4.0
+2025,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,5,0.99,0.71,0.827,10,40,Division Director,82002.0,84199.0,78000,0.974,1.065,0.625,1,4.0
+2025,SAIS_101,School B,Mid-Atlantic,Small,Day,1,8,5,0.99,0.71,0.827,10,40,Administrator,92342.0,96002.0,90000,0.962,1.046,0.625,1,4.0
+2025,SAIS_102,School C,Southeast,Large,Hybrid,1,18,14,0.871,0.893,0.98,30,98,Teacher,52645.0,54533.0,58000,0.965,0.924,0.778,1,3.27
+2025,SAIS_102,School C,Southeast,Large,Hybrid,1,18,14,0.871,0.893,0.98,30,98,Division Director,72502.0,73099.0,78000,0.992,0.933,0.778,1,3.27
+2025,SAIS_102,School C,Southeast,Large,Hybrid,1,18,14,0.871,0.893,0.98,30,98,Administrator,83989.0,84949.0,90000,0.989,0.939,0.778,1,3.27
+2025,SAIS_103,School D,Southeast,Large,Boarding,1,18,18,0.99,0.774,0.938,30,93,Teacher,44857.0,47230.0,58000,0.95,0.794,1.0,1,3.1
+2025,SAIS_103,School D,Southeast,Large,Boarding,1,18,18,0.99,0.774,0.938,30,93,Division Director,62836.0,64816.0,78000,0.969,0.818,1.0,1,3.1
+2025,SAIS_103,School D,Southeast,Large,Boarding,1,18,18,0.99,0.774,0.938,30,93,Administrator,88940.0,86325.0,90000,1.03,0.974,1.0,1,3.1
+2025,SAIS_104,School E,Southeast,Small,Day,1,8,7,0.864,0.866,0.792,10,33,Teacher,57113.0,61041.0,58000,0.936,1.019,0.875,1,3.3
+2025,SAIS_104,School E,Southeast,Small,Day,1,8,7,0.864,0.866,0.792,10,33,Division Director,82228.0,83046.0,78000,0.99,1.059,0.875,1,3.3
+2025,SAIS_104,School E,Southeast,Small,Day,1,8,7,0.864,0.866,0.792,10,33,Administrator,84467.0,84553.0,90000,0.999,0.939,0.875,1,3.3
+2025,SAIS_105,School F,Southeast,Large,Day,1,18,18,0.912,0.82,0.868,30,90,Teacher,57965.0,60740.0,58000,0.954,1.023,1.0,1,3.0
+2025,SAIS_105,School F,Southeast,Large,Day,1,18,18,0.912,0.82,0.868,30,90,Division Director,74620.0,77273.0,78000,0.966,0.974,1.0,1,3.0
+2025,SAIS_105,School F,Southeast,Large,Day,1,18,18,0.912,0.82,0.868,30,90,Administrator,90492.0,91405.0,90000,0.99,1.011,1.0,1,3.0
+2025,SAIS_106,School G,Midwest,Small,Boarding,1,8,8,0.829,0.778,0.79,10,29,Teacher,58830.0,58671.0,58000,1.003,1.013,1.0,1,2.9
+2025,SAIS_106,School G,Midwest,Small,Boarding,1,8,8,0.829,0.778,0.79,10,29,Division Director,71462.0,71029.0,78000,1.006,0.913,1.0,1,2.9
+2025,SAIS_106,School G,Midwest,Small,Boarding,1,8,8,0.829,0.778,0.79,10,29,Administrator,98384.0,99137.0,90000,0.992,1.097,1.0,1,2.9
+2025,SAIS_107,School H,Southwest,Small,Day,1,8,8,0.797,0.7,0.656,10,40,Teacher,60368.0,61705.0,58000,0.978,1.052,1.0,1,4.0
+2025,SAIS_107,School H,Southwest,Small,Day,1,8,8,0.797,0.7,0.656,10,40,Division Director,77544.0,81950.0,78000,0.946,1.022,1.0,1,4.0
+2025,SAIS_107,School H,Southwest,Small,Day,1,8,8,0.797,0.7,0.656,10,40,Administrator,106735.0,108484.0,90000,0.984,1.196,1.0,1,4.0
+2025,SAIS_108,School I,Midwest,Medium,Boarding,1,12,9,0.977,0.838,0.934,18,52,Teacher,60247.0,58128.0,58000,1.036,1.02,0.75,1,2.89
+2025,SAIS_108,School I,Midwest,Medium,Boarding,1,12,9,0.977,0.838,0.934,18,52,Division Director,86566.0,84225.0,78000,1.028,1.095,0.75,1,2.89
+2025,SAIS_108,School I,Midwest,Medium,Boarding,1,12,9,0.977,0.838,0.934,18,52,Administrator,83146.0,87493.0,90000,0.95,0.948,0.75,1,2.89
+2025,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.897,0.888,0.849,18,66,Teacher,57787.0,59747.0,58000,0.967,1.013,0.75,1,3.67
+2025,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.897,0.888,0.849,18,66,Division Director,70544.0,75825.0,78000,0.93,0.938,0.75,1,3.67
+2025,SAIS_109,School J,Mid-Atlantic,Medium,Day,1,12,9,0.897,0.888,0.849,18,66,Administrator,96552.0,98302.0,90000,0.982,1.083,0.75,1,3.67
+2025,SAIS_110,School K,Midwest,Small,Boarding,1,8,3,0.735,0.773,0.97,10,30,Teacher,49331.0,50720.0,58000,0.973,0.863,0.375,1,3.0
+2025,SAIS_110,School K,Midwest,Small,Boarding,1,8,3,0.735,0.773,0.97,10,30,Division Director,71297.0,79299.0,78000,0.899,0.965,0.375,1,3.0
+2025,SAIS_110,School K,Midwest,Small,Boarding,1,8,3,0.735,0.773,0.97,10,30,Administrator,87400.0,89818.0,90000,0.973,0.985,0.375,1,3.0
+2025,SAIS_111,School L,Southwest,Small,Hybrid,1,8,7,0.99,0.89,0.951,10,25,Teacher,69297.0,70584.0,58000,0.982,1.206,0.875,1,2.5
+2025,SAIS_111,School L,Southwest,Small,Hybrid,1,8,7,0.99,0.89,0.951,10,25,Division Director,77269.0,78905.0,78000,0.979,1.001,0.875,1,2.5
+2025,SAIS_111,School L,Southwest,Small,Hybrid,1,8,7,0.99,0.89,0.951,10,25,Administrator,90300.0,92552.0,90000,0.976,1.016,0.875,1,2.5
+2025,SAIS_112,School M,Southeast,Medium,Day,1,12,8,0.824,0.797,0.839,18,53,Teacher,55209.0,56779.0,58000,0.972,0.965,0.667,1,2.94
+2025,SAIS_112,School M,Southeast,Medium,Day,1,12,8,0.824,0.797,0.839,18,53,Division Director,80439.0,89330.0,78000,0.9,1.088,0.667,1,2.94
+2025,SAIS_112,School M,Southeast,Medium,Day,1,12,8,0.824,0.797,0.839,18,53,Administrator,96180.0,94537.0,90000,1.017,1.06,0.667,1,2.94
+2025,SAIS_113,School N,Southwest,Large,Hybrid,1,18,10,0.849,0.77,0.752,30,91,Teacher,53694.0,52000.0,58000,1.033,0.911,0.556,1,3.03
+2025,SAIS_113,School N,Southwest,Large,Hybrid,1,18,10,0.849,0.77,0.752,30,91,Division Director,84592.0,83085.0,78000,1.018,1.075,0.556,1,3.03
+2025,SAIS_113,School N,Southwest,Large,Hybrid,1,18,10,0.849,0.77,0.752,30,91,Administrator,92561.0,97831.0,90000,0.946,1.058,0.556,1,3.03
+2025,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,13,0.949,0.702,0.832,30,94,Teacher,57799.0,57722.0,58000,1.001,0.996,0.722,1,3.13
+2025,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,13,0.949,0.702,0.832,30,94,Division Director,80984.0,83560.0,78000,0.969,1.055,0.722,1,3.13
+2025,SAIS_114,School O,Mid-Atlantic,Large,Day,1,18,13,0.949,0.702,0.832,30,94,Administrator,97159.0,102535.0,90000,0.948,1.109,0.722,1,3.13
+2025,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,10,0.961,0.775,0.878,18,50,Teacher,62962.0,64613.0,58000,0.974,1.1,0.833,1,2.78
+2025,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,10,0.961,0.775,0.878,18,50,Division Director,76673.0,75803.0,78000,1.011,0.977,0.833,1,2.78
+2025,SAIS_115,School P,Mid-Atlantic,Medium,Day,1,12,10,0.961,0.775,0.878,18,50,Administrator,83652.0,89205.0,90000,0.938,0.96,0.833,1,2.78
+2025,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,6,0.963,0.698,0.9,18,45,Teacher,62935.0,63808.0,58000,0.986,1.093,0.5,1,2.5
+2025,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,6,0.963,0.698,0.9,18,45,Division Director,73510.0,76283.0,78000,0.964,0.96,0.5,1,2.5
+2025,SAIS_116,School Q,Southeast,Medium,Boarding,1,12,6,0.963,0.698,0.9,18,45,Administrator,89409.0,91339.0,90000,0.979,1.004,0.5,1,2.5
+2025,SAIS_117,School R,Southwest,Small,Boarding,1,8,8,0.904,0.812,0.867,10,31,Teacher,57231.0,61625.0,58000,0.929,1.025,1.0,1,3.1
+2025,SAIS_117,School R,Southwest,Small,Boarding,1,8,8,0.904,0.812,0.867,10,31,Division Director,69667.0,69507.0,78000,1.002,0.892,1.0,1,3.1
+2025,SAIS_117,School R,Southwest,Small,Boarding,1,8,8,0.904,0.812,0.867,10,31,Administrator,90051.0,92409.0,90000,0.974,1.014,1.0,1,3.1
+2025,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,14,0.932,0.757,0.782,30,97,Teacher,54746.0,55174.0,58000,0.992,0.948,0.778,1,3.23
+2025,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,14,0.932,0.757,0.782,30,97,Division Director,69248.0,68503.0,78000,1.011,0.883,0.778,1,3.23
+2025,SAIS_118,School S,Mid-Atlantic,Large,Boarding,1,18,14,0.932,0.757,0.782,30,97,Administrator,94315.0,95491.0,90000,0.988,1.054,0.778,1,3.23
+2025,SAIS_119,School T,Southeast,Large,Hybrid,1,18,16,0.99,0.881,0.832,30,88,Teacher,52091.0,53111.0,58000,0.981,0.907,0.889,1,2.93
+2025,SAIS_119,School T,Southeast,Large,Hybrid,1,18,16,0.99,0.881,0.832,30,88,Division Director,77051.0,80410.0,78000,0.958,1.009,0.889,1,2.93
+2025,SAIS_119,School T,Southeast,Large,Hybrid,1,18,16,0.99,0.881,0.832,30,88,Administrator,86908.0,90781.0,90000,0.957,0.987,0.889,1,2.93
+2025,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,5,0.721,0.726,0.712,10,26,Teacher,62789.0,65989.0,58000,0.952,1.11,0.625,1,2.6
+2025,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,5,0.721,0.726,0.712,10,26,Division Director,95676.0,96176.0,78000,0.995,1.23,0.625,1,2.6
+2025,SAIS_120,School U,Mid-Atlantic,Small,Boarding,1,8,5,0.721,0.726,0.712,10,26,Administrator,90658.0,95004.0,90000,0.954,1.031,0.625,1,2.6
+2025,SAIS_121,School V,Southwest,Large,Hybrid,1,18,15,0.821,0.81,0.98,30,95,Teacher,62004.0,64661.0,58000,0.959,1.092,0.833,1,3.17
+2025,SAIS_121,School V,Southwest,Large,Hybrid,1,18,15,0.821,0.81,0.98,30,95,Division Director,79049.0,76514.0,78000,1.033,0.997,0.833,1,3.17
+2025,SAIS_121,School V,Southwest,Large,Hybrid,1,18,15,0.821,0.81,0.98,30,95,Administrator,86930.0,84041.0,90000,1.034,0.95,0.833,1,3.17
+2025,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,15,0.823,0.851,0.98,30,99,Teacher,51099.0,53329.0,58000,0.958,0.9,0.833,1,3.3
+2025,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,15,0.823,0.851,0.98,30,99,Division Director,77079.0,78832.0,78000,0.978,0.999,0.833,1,3.3
+2025,SAIS_122,School W,Mid-Atlantic,Large,Boarding,1,18,15,0.823,0.851,0.98,30,99,Administrator,95260.0,96678.0,90000,0.985,1.066,0.833,1,3.3
+2025,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.936,0.849,0.968,10,38,Teacher,63172.0,63567.0,58000,0.994,1.093,0.375,1,3.8
+2025,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.936,0.849,0.968,10,38,Division Director,76202.0,81922.0,78000,0.93,1.014,0.375,1,3.8
+2025,SAIS_123,School X,Mid-Atlantic,Small,Boarding,1,8,3,0.936,0.849,0.968,10,38,Administrator,93937.0,95249.0,90000,0.986,1.051,0.375,1,3.8
